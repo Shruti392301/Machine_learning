@@ -1,4 +1,4 @@
-# 🤖 Machine Learning Notebooks Repository
+# Machine Learning Notebooks Repository
 
 A comprehensive collection of machine learning algorithms, models, and techniques implemented using both **from-scratch logic** and **industry-standard libraries**.
 
@@ -6,7 +6,7 @@ This repository serves as a structured guide for **Supervised** and **Unsupervis
 
 ---
 
-## 📂 Repository Structure
+##  Repository Structure
 
 ### 🔹 1. Supervised Learning
 
